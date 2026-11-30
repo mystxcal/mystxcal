@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
   <title id="title">30-day cumulative token use</title>
-  <desc id="description">Cumulative token use from 2026-10-31 through 2026-11-29, totaling 27,116,829,736 tokens.</desc>
+  <desc id="description">Cumulative token use from 2026-11-01 through 2026-11-30, totaling 26,757,682,693 tokens.</desc>
   <defs>
     <linearGradient id="spectral" gradientUnits="userSpaceOnUse" x1="124" y1="0" x2="1136" y2="0">
       <stop offset="0" stop-color="#9bffdc"/>
@@ -53,27 +53,27 @@
 
   <rect x="64" y="37" width="24" height="2" rx="1" fill="#9bffdc"/>
   <text x="100" y="43" fill="#9bffdc" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="3.2">PERSONAL INSTRUMENT / 30D</text>
-  <text x="1136" y="43" text-anchor="end" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2">UPDATED 2026-11-29</text>
+  <text x="1136" y="43" text-anchor="end" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2">UPDATED 2026-11-30</text>
 
   <text x="62" y="95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.4">
     <tspan fill="#f2f7f6">token</tspan><tspan fill="url(#wordmark)"> use</tspan>
   </text>
   <text x="252" y="93" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2">CUMULATIVE / ALL SURFACES</text>
-  <text x="1136" y="94" text-anchor="end" fill="#c7fff0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="1.2">27.1B TOKENS</text>
+  <text x="1136" y="94" text-anchor="end" fill="#c7fff0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="1.2">26.8B TOKENS</text>
 
   <g fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">
     <path d="M124 284.00H1136" stroke="#16262b" stroke-width="1"/><text x="106" y="288.00" text-anchor="end">0</text><path d="M124 226.67H1136" stroke="#16262b" stroke-width="1"/><text x="106" y="230.67" text-anchor="end">10B</text><path d="M124 169.33H1136" stroke="#16262b" stroke-width="1"/><text x="106" y="173.33" text-anchor="end">20B</text><path d="M124 112.00H1136" stroke="#16262b" stroke-width="1"/><text x="106" y="116.00" text-anchor="end">30B</text>
-    <text x="124.00" y="311" text-anchor="start">OCT 31</text><text x="612.55" y="311" text-anchor="middle">NOV 14</text><text x="1136.00" y="311" text-anchor="end">NOV 29</text>
+    <text x="124.00" y="311" text-anchor="start">NOV 1</text><text x="612.55" y="311" text-anchor="middle">NOV 15</text><text x="1136.00" y="311" text-anchor="end">NOV 30</text>
   </g>
   <path d="M124.00 112V284" stroke="#101d21" stroke-width="1"/><path d="M368.28 112V284" stroke="#101d21" stroke-width="1"/><path d="M612.55 112V284" stroke="#101d21" stroke-width="1"/><path d="M856.83 112V284" stroke="#101d21" stroke-width="1"/><path d="M1136.00 112V284" stroke="#101d21" stroke-width="1"/>
 
-  <path d="M124.00 277.37 L158.90 261.07 L193.79 250.13 L228.69 249.17 L263.59 246.90 L298.48 245.92 L333.38 245.82 L368.28 245.38 L403.17 243.69 L438.07 237.33 L472.97 234.70 L507.86 234.55 L542.76 234.35 L577.66 234.35 L612.55 234.33 L647.45 223.50 L682.34 221.54 L717.24 212.38 L752.14 209.54 L787.03 207.33 L821.93 207.33 L856.83 204.52 L891.72 202.18 L926.62 196.93 L961.52 194.44 L996.41 186.46 L1031.31 173.95 L1066.21 159.02 L1101.10 136.91 L1136.00 128.53 L1136.00 284.00 L124 284.00 Z" fill="url(#area)"/>
-  <path d="M124.00 277.37 L158.90 261.07 L193.79 250.13 L228.69 249.17 L263.59 246.90 L298.48 245.92 L333.38 245.82 L368.28 245.38 L403.17 243.69 L438.07 237.33 L472.97 234.70 L507.86 234.55 L542.76 234.35 L577.66 234.35 L612.55 234.33 L647.45 223.50 L682.34 221.54 L717.24 212.38 L752.14 209.54 L787.03 207.33 L821.93 207.33 L856.83 204.52 L891.72 202.18 L926.62 196.93 L961.52 194.44 L996.41 186.46 L1031.31 173.95 L1066.21 159.02 L1101.10 136.91 L1136.00 128.53" fill="none" stroke="url(#spectral)" stroke-width="7" stroke-opacity=".2" filter="url(#signalGlow)"/>
-  <path d="M124.00 277.37 L158.90 261.07 L193.79 250.13 L228.69 249.17 L263.59 246.90 L298.48 245.92 L333.38 245.82 L368.28 245.38 L403.17 243.69 L438.07 237.33 L472.97 234.70 L507.86 234.55 L542.76 234.35 L577.66 234.35 L612.55 234.33 L647.45 223.50 L682.34 221.54 L717.24 212.38 L752.14 209.54 L787.03 207.33 L821.93 207.33 L856.83 204.52 L891.72 202.18 L926.62 196.93 L961.52 194.44 L996.41 186.46 L1031.31 173.95 L1066.21 159.02 L1101.10 136.91 L1136.00 128.53" fill="none" stroke="url(#spectral)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M124.00 267.70 L158.90 256.77 L193.79 255.80 L228.69 253.53 L263.59 252.55 L298.48 252.46 L333.38 252.01 L368.28 250.32 L403.17 243.96 L438.07 241.34 L472.97 241.18 L507.86 240.98 L542.76 240.98 L577.66 240.96 L612.55 230.13 L647.45 228.17 L682.34 219.01 L717.24 216.17 L752.14 213.96 L787.03 213.96 L821.93 211.15 L856.83 208.82 L891.72 203.56 L926.62 201.07 L961.52 193.09 L996.41 180.58 L1031.31 165.65 L1066.21 143.54 L1101.10 135.10 L1136.00 130.59 L1136.00 284.00 L124 284.00 Z" fill="url(#area)"/>
+  <path d="M124.00 267.70 L158.90 256.77 L193.79 255.80 L228.69 253.53 L263.59 252.55 L298.48 252.46 L333.38 252.01 L368.28 250.32 L403.17 243.96 L438.07 241.34 L472.97 241.18 L507.86 240.98 L542.76 240.98 L577.66 240.96 L612.55 230.13 L647.45 228.17 L682.34 219.01 L717.24 216.17 L752.14 213.96 L787.03 213.96 L821.93 211.15 L856.83 208.82 L891.72 203.56 L926.62 201.07 L961.52 193.09 L996.41 180.58 L1031.31 165.65 L1066.21 143.54 L1101.10 135.10 L1136.00 130.59" fill="none" stroke="url(#spectral)" stroke-width="7" stroke-opacity=".2" filter="url(#signalGlow)"/>
+  <path d="M124.00 267.70 L158.90 256.77 L193.79 255.80 L228.69 253.53 L263.59 252.55 L298.48 252.46 L333.38 252.01 L368.28 250.32 L403.17 243.96 L438.07 241.34 L472.97 241.18 L507.86 240.98 L542.76 240.98 L577.66 240.96 L612.55 230.13 L647.45 228.17 L682.34 219.01 L717.24 216.17 L752.14 213.96 L787.03 213.96 L821.93 211.15 L856.83 208.82 L891.72 203.56 L926.62 201.07 L961.52 193.09 L996.41 180.58 L1031.31 165.65 L1066.21 143.54 L1101.10 135.10 L1136.00 130.59" fill="none" stroke="url(#spectral)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 
   <path d="M1136.00 112V284" stroke="#b5a3ff" stroke-width="1" stroke-dasharray="2 6" opacity=".55"/>
-  <circle cx="1136.00" cy="128.53" r="6" fill="#b5a3ff" fill-opacity=".18"/>
-  <circle cx="1136.00" cy="128.53" r="3.5" fill="#05080b" stroke="#b5a3ff" stroke-width="2"/>
+  <circle cx="1136.00" cy="130.59" r="6" fill="#b5a3ff" fill-opacity=".18"/>
+  <circle cx="1136.00" cy="130.59" r="3.5" fill="#05080b" stroke="#b5a3ff" stroke-width="2"/>
 
   <g fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1.5">
     <text x="60" y="198" transform="rotate(-90 60 198)" text-anchor="middle">CUMULATIVE TOKENS</text>
