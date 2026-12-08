@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
   <title id="title">Language mix across all repositories</title>
-  <desc id="description">Haskell 26.5%, JavaScript 19.5%, Python 13%, Rust 11.9%, TypeScript 8.9%, totalling 40.5 MB of source.</desc>
+  <desc id="description">Haskell 26.4%, JavaScript 19.6%, Python 13%, Rust 12%, TypeScript 8.8%, totalling 40.7 MB of source.</desc>
   <defs>
     <linearGradient id="barSheen" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff" stop-opacity=".13"/>
@@ -53,47 +53,47 @@
 
   <rect x="64" y="37" width="24" height="2" rx="1" fill="#9bffdc"/>
   <text x="100" y="43" fill="#9bffdc" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="3.2">PERSONAL INSTRUMENT / LANGUAGES</text>
-  <text x="1136" y="43" text-anchor="end" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2">UPDATED 2026-12-07</text>
+  <text x="1136" y="43" text-anchor="end" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2">UPDATED 2026-12-08</text>
 
   <text x="62" y="95" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.4">
     <tspan fill="#f2f7f6">code</tspan><tspan fill="url(#wordmark)"> mix</tspan>
   </text>
   <text x="252" y="93" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2">BY BYTES / ALL REPOSITORIES</text>
-  <text x="1136" y="94" text-anchor="end" fill="#c7fff0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="1.2">40.5 MB</text>
+  <text x="1136" y="94" text-anchor="end" fill="#c7fff0" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="1.2">40.7 MB</text>
   <text x="1136" y="112" text-anchor="end" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">18 LANGUAGES</text>
 
   <g filter="url(#barGlow)" opacity=".2">
-    <rect x="62.00" y="148" width="285.11" height="22" fill="#5e5086"/>
-    <rect x="347.11" y="148" width="209.46" height="22" fill="#f1e05a"/>
-    <rect x="556.56" y="148" width="139.70" height="22" fill="#3572A5"/>
-    <rect x="696.26" y="148" width="128.18" height="22" fill="#dea584"/>
-    <rect x="824.44" y="148" width="95.67" height="22" fill="#3178c6"/>
-    <rect x="920.11" y="148" width="66.41" height="22" fill="#ff3e00"/>
-    <rect x="986.53" y="148" width="44.65" height="22" fill="#f34b7d"/>
-    <rect x="1031.18" y="148" width="31.11" height="22" fill="#e34c26"/>
-    <rect x="1062.28" y="148" width="26.00" height="22" fill="#663399"/>
-    <rect x="1088.28" y="148" width="49.72" height="22" fill="#3d4f5c"/>
+    <rect x="62.00" y="148" width="283.66" height="22" fill="#5e5086"/>
+    <rect x="345.66" y="148" width="210.98" height="22" fill="#f1e05a"/>
+    <rect x="556.64" y="148" width="139.83" height="22" fill="#3572A5"/>
+    <rect x="696.47" y="148" width="128.79" height="22" fill="#dea584"/>
+    <rect x="825.25" y="148" width="95.19" height="22" fill="#3178c6"/>
+    <rect x="920.44" y="148" width="66.52" height="22" fill="#ff3e00"/>
+    <rect x="986.96" y="148" width="44.42" height="22" fill="#f34b7d"/>
+    <rect x="1031.39" y="148" width="30.95" height="22" fill="#e34c26"/>
+    <rect x="1062.33" y="148" width="26.16" height="22" fill="#663399"/>
+    <rect x="1088.50" y="148" width="49.50" height="22" fill="#3d4f5c"/>
   </g>
   <g clip-path="url(#barClip)">
-    <rect x="62.00" y="148" width="285.11" height="22" fill="#5e5086"/>
-    <rect x="347.11" y="148" width="209.46" height="22" fill="#f1e05a"/>
-    <rect x="556.56" y="148" width="139.70" height="22" fill="#3572A5"/>
-    <rect x="696.26" y="148" width="128.18" height="22" fill="#dea584"/>
-    <rect x="824.44" y="148" width="95.67" height="22" fill="#3178c6"/>
-    <rect x="920.11" y="148" width="66.41" height="22" fill="#ff3e00"/>
-    <rect x="986.53" y="148" width="44.65" height="22" fill="#f34b7d"/>
-    <rect x="1031.18" y="148" width="31.11" height="22" fill="#e34c26"/>
-    <rect x="1062.28" y="148" width="26.00" height="22" fill="#663399"/>
-    <rect x="1088.28" y="148" width="49.72" height="22" fill="#3d4f5c"/>
-    <rect x="346.61" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="556.06" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="695.76" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="823.94" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="919.61" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="986.03" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="1030.68" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="1061.78" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
-    <rect x="1087.78" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="62.00" y="148" width="283.66" height="22" fill="#5e5086"/>
+    <rect x="345.66" y="148" width="210.98" height="22" fill="#f1e05a"/>
+    <rect x="556.64" y="148" width="139.83" height="22" fill="#3572A5"/>
+    <rect x="696.47" y="148" width="128.79" height="22" fill="#dea584"/>
+    <rect x="825.25" y="148" width="95.19" height="22" fill="#3178c6"/>
+    <rect x="920.44" y="148" width="66.52" height="22" fill="#ff3e00"/>
+    <rect x="986.96" y="148" width="44.42" height="22" fill="#f34b7d"/>
+    <rect x="1031.39" y="148" width="30.95" height="22" fill="#e34c26"/>
+    <rect x="1062.33" y="148" width="26.16" height="22" fill="#663399"/>
+    <rect x="1088.50" y="148" width="49.50" height="22" fill="#3d4f5c"/>
+    <rect x="345.16" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="556.14" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="695.97" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="824.75" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="919.94" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="986.46" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="1030.89" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="1061.83" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
+    <rect x="1088.00" y="148" width="1" height="22" fill="#05080b" fill-opacity=".5"/>
     <rect x="62" y="148" width="1076" height="22" fill="url(#barSheen)"/>
   </g>
   <rect x="62" y="148" width="1076" height="22" rx="11" fill="none" stroke="#16262b" stroke-opacity=".8"/>
@@ -105,61 +105,61 @@
   <g>
     <rect x="62.0" y="214" width="10" height="10" rx="2.5" fill="#5e5086"/>
     <text x="80.0" y="224" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">Haskell</text>
-    <text x="62.0" y="253" fill="#5e5086" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">26.5%</text>
+    <text x="62.0" y="253" fill="#5e5086" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">26.4%</text>
     <text x="62.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">10.7 MB</text>
   </g>
   <g>
     <rect x="305.0" y="214" width="10" height="10" rx="2.5" fill="#f1e05a"/>
     <text x="323.0" y="224" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">JavaScript</text>
-    <text x="305.0" y="253" fill="#f1e05a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">19.5%</text>
-    <text x="305.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">7.87 MB</text>
+    <text x="305.0" y="253" fill="#f1e05a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">19.6%</text>
+    <text x="305.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">7.97 MB</text>
   </g>
   <g>
     <rect x="548.0" y="214" width="10" height="10" rx="2.5" fill="#3572A5"/>
     <text x="566.0" y="224" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">Python</text>
     <text x="548.0" y="253" fill="#3572A5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">13.0%</text>
-    <text x="548.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">5.25 MB</text>
+    <text x="548.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">5.28 MB</text>
   </g>
   <g>
     <rect x="791.0" y="214" width="10" height="10" rx="2.5" fill="#dea584"/>
     <text x="809.0" y="224" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">Rust</text>
-    <text x="791.0" y="253" fill="#dea584" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">11.9%</text>
-    <text x="791.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">4.82 MB</text>
+    <text x="791.0" y="253" fill="#dea584" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">12.0%</text>
+    <text x="791.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">4.87 MB</text>
   </g>
   <g>
     <rect x="1034.0" y="214" width="10" height="10" rx="2.5" fill="#3178c6"/>
     <text x="1052.0" y="224" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">TypeScript</text>
-    <text x="1034.0" y="253" fill="#3178c6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">8.89%</text>
+    <text x="1034.0" y="253" fill="#3178c6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">8.85%</text>
     <text x="1034.0" y="270" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">3.6 MB</text>
   </g>
   <g>
     <rect x="62.0" y="286" width="10" height="10" rx="2.5" fill="#ff3e00"/>
     <text x="80.0" y="296" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">Svelte</text>
-    <text x="62.0" y="325" fill="#ff3e00" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">6.17%</text>
-    <text x="62.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">2.5 MB</text>
+    <text x="62.0" y="325" fill="#ff3e00" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">6.18%</text>
+    <text x="62.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">2.51 MB</text>
   </g>
   <g>
     <rect x="305.0" y="286" width="10" height="10" rx="2.5" fill="#f34b7d"/>
     <text x="323.0" y="296" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">C++</text>
-    <text x="305.0" y="325" fill="#f34b7d" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">4.15%</text>
+    <text x="305.0" y="325" fill="#f34b7d" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">4.13%</text>
     <text x="305.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">1.68 MB</text>
   </g>
   <g>
     <rect x="548.0" y="286" width="10" height="10" rx="2.5" fill="#e34c26"/>
     <text x="566.0" y="296" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">HTML</text>
-    <text x="548.0" y="325" fill="#e34c26" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">2.89%</text>
+    <text x="548.0" y="325" fill="#e34c26" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">2.88%</text>
     <text x="548.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">1.17 MB</text>
   </g>
   <g>
     <rect x="791.0" y="286" width="10" height="10" rx="2.5" fill="#663399"/>
     <text x="809.0" y="296" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">CSS</text>
-    <text x="791.0" y="325" fill="#663399" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">2.42%</text>
-    <text x="791.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">978 KB</text>
+    <text x="791.0" y="325" fill="#663399" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">2.43%</text>
+    <text x="791.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">989 KB</text>
   </g>
   <g>
     <rect x="1034.0" y="286" width="10" height="10" rx="2.5" fill="#3d4f5c"/>
     <text x="1052.0" y="296" fill="#f2f7f6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4">Other</text>
-    <text x="1034.0" y="325" fill="#3d4f5c" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">4.62%</text>
+    <text x="1034.0" y="325" fill="#3d4f5c" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.8">4.60%</text>
     <text x="1034.0" y="342" fill="#5f7173" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">1.87 MB</text>
   </g>
 </svg>
